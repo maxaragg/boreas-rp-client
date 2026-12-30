@@ -1,22 +1,22 @@
 ![Boreas RP — модули для Windows x64. Двое идут по зимнику к полярной станции.](relay.png)
 
-## [↓ Скачать ZIP для Windows x64](https://github.com/maxaragg/boreas-rp-client/releases/download/v0.38/Boreas-RP-0.38-Client-Win64.zip)
+## [↓ Скачать ZIP для Windows x64](https://raw.githubusercontent.com/maxaragg/boreas-rp-client/main/downloads/Boreas-RP-0.38.1-Client-Win64.zip)
 
-**Версия 0.38** · 19,3 МиБ · [Страница выпуска](https://github.com/maxaragg/boreas-rp-client/releases/tag/v0.38) · [Boreas RP в Мастерской Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860354518)
+**Версия 0.38.1** · 19,3 МиБ · [Проверить сумму](SHA256SUMS) · [Мастерская Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860354518)
 
-**Для входа в игру ZIP не нужен.** Подпишитесь на режим и три дополнения в Steam. Звук и туман уже работают. Этот комплект меняет обработку звука и тумана на вашем компьютере и добавляет русский голос Windows для местного чата.
+**Для игры ZIP не нужен.** В архиве лежат четыре дополнительных модуля для 64-разрядного Garry’s Mod в Windows.
 
-> **Уже установлен комплект 0.37?** Скопируйте из нового ZIP только `gmcl_boreasvox_win64.dll`. Остальные три файла не изменились.
+> Если модули 0.38 уже установлены, оставьте их. Библиотеки не менялись. В комплекте обновилась инструкция. После 0.37 для голоса Windows достаточно добавить `gmcl_boreasvox_win64.dll`.
 
 ## Что меняется в игре
 
-| | Только Мастерская | С модулями |
+| | Без модулей | С модулями |
 | --- | --- | --- |
 | **Звук** | Звуки игры и голосовой чат | BodyEar и Steam Audio учитывают препятствия между вами и источником звука. |
 | **Туман** | Ветер и рельеф учитываются в Lua | BoreasMist рассчитывает объём тумана для той же погоды. |
-| **Чтение чата** | Синтез через Web Audio, если в игре доступен Chromium | BoreasVox читает реплики голосом Microsoft Irina, если он установлен в Windows. |
+| **Чтение чата** | Web Audio или резервный игровой синтез | BoreasVox читает реплики голосом Microsoft Irina, если он установлен в Windows. |
 
-Чтобы услышать реплики, откройте местный чат на <kbd>Y</kbd> и нажмите <kbd>Tab</kbd> в **пустой строке**. Повторное нажатие выключает чтение. По умолчанию оно отключено. Если «Ирины» нет, игра попробует Web Audio. Синтез речи работает локально.
+Свою реплику слышите вы и игроки рядом. Озвучка включается при первом входе после обновления. Откройте чат на <kbd>Y</kbd> и нажмите <kbd>Tab</kbd> в **пустой строке**, чтобы переключить её. В <kbd>F4</kbd> → «Настройки» → «Звук и голоса» можно изменить громкость. Синтез работает локально.
 
 ## Установка
 
@@ -42,10 +42,10 @@ GarrysMod
 Откройте PowerShell в папке загрузки и выполните
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Boreas-RP-0.38-Client-Win64.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Boreas-RP-0.38.1-Client-Win64.zip
 ```
 
-Сравните поле `Hash` с [контрольной суммой ZIP](SHA256SUMS). Регистр букв не важен. Если значения отличаются, скачайте файл заново со [страницы выпуска](https://github.com/maxaragg/boreas-rp-client/releases/tag/v0.38).
+Сравните поле `Hash` с [контрольной суммой ZIP](SHA256SUMS). Регистр букв не важен. Если значения отличаются, скачайте [архив](https://raw.githubusercontent.com/maxaragg/boreas-rp-client/main/downloads/Boreas-RP-0.38.1-Client-Win64.zip) заново.
 
 Внутри архива есть инструкция, `SHA256.txt` с суммами четырёх DLL и папка `notices` с уведомлениями о сторонних компонентах. Сохраняйте её при передаче комплекта.
 
@@ -54,7 +54,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Boreas-RP-0.38-Client-Win64.zip
 <details>
 <summary><strong>В архиве нет DLL или игра их не видит</strong></summary>
 
-Выберите ссылку **«Скачать ZIP для Windows x64»** вверху страницы. Кнопка GitHub **Code → Download ZIP** скачивает только файлы этой страницы. Проверьте разрядность игры и путь до DLL. В пути `GarrysMod\garrysmod\lua\bin` после корневой папки должна быть только одна папка `garrysmod`.
+Выберите ссылку **«Скачать ZIP для Windows x64»** вверху страницы. Кнопка GitHub **Code → Download ZIP** скачивает весь репозиторий, включая старые комплекты. Проверьте разрядность игры и путь до DLL. В пути `GarrysMod\garrysmod\lua\bin` после корневой папки должна быть только одна папка `garrysmod`.
 
 </details>
 
