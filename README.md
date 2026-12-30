@@ -1,12 +1,14 @@
 ![Boreas RP — модули для Windows x64. Двое идут по зимнику к полярной станции.](relay.png)
 
-## [↓ Скачать ZIP для Windows x64](https://raw.githubusercontent.com/maxaragg/boreas-rp-client/main/downloads/Boreas-RP-0.39-Client-Win64.zip)
+## [↓ Скачать ZIP для Windows x64](https://raw.githubusercontent.com/maxaragg/boreas-rp-client/main/downloads/Boreas-RP-0.39.1-Client-Win64.zip)
 
-**Версия 0.39** · 19,3 МиБ · [Проверить сумму](SHA256SUMS) · [Мастерская Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860354518)
+**Версия 0.39.1** · 19,3 МиБ · [Проверить сумму](SHA256SUMS) · [Мастерская Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860354518)
 
 **Свет, материалы и погода загружаются вместе с игрой.** Для входа на сервер и работы графики устанавливать этот архив не нужно. В архиве лежат четыре дополнительных модуля для 64-разрядного Garry’s Mod в Windows.
 
-> Если модули 0.38 или 0.38.1 уже установлены, оставьте их. Библиотеки не менялись. В комплекте обновилась инструкция. После 0.37 для голоса Windows достаточно добавить `gmcl_boreasvox_win64.dll`.
+В **0.39.1** в жилые комнаты вернулся тёплый свет. Чтобы открыть или закрыть незапертую дверь, нажмите **E**. Для заселения глава или администратор нажимает **Alt + E**. Жилец поворачивает ключ через **Shift + E**.
+
+> Если модули 0.38, 0.38.1 или 0.39 уже установлены, оставьте их. Библиотеки не менялись. В комплекте обновилась инструкция. После 0.37 для голоса Windows достаточно добавить `gmcl_boreasvox_win64.dll`.
 
 ## Что меняется в игре
 
@@ -42,10 +44,10 @@ GarrysMod
 Откройте PowerShell в папке загрузки и выполните
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Boreas-RP-0.39-Client-Win64.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Boreas-RP-0.39.1-Client-Win64.zip
 ```
 
-Сравните поле `Hash` с [контрольной суммой ZIP](SHA256SUMS). Регистр букв не важен. Если значения отличаются, скачайте [архив](https://raw.githubusercontent.com/maxaragg/boreas-rp-client/main/downloads/Boreas-RP-0.39-Client-Win64.zip) заново.
+Сравните поле `Hash` с [контрольной суммой ZIP](SHA256SUMS). Регистр букв не важен. Если значения отличаются, скачайте [архив](https://raw.githubusercontent.com/maxaragg/boreas-rp-client/main/downloads/Boreas-RP-0.39.1-Client-Win64.zip) заново.
 
 Внутри архива есть инструкция, `SHA256.txt` с суммами четырёх DLL и папка `notices` с уведомлениями о сторонних компонентах. Сохраняйте её при передаче комплекта.
 
